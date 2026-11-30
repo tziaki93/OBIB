@@ -24,7 +24,5 @@ Counts for version 2.8 were computed with ROBOT and exclude the example individu
 | `OBIB_competency_questions.txt` | The 24 competency questions |
 | `OBIB_competency_questions_verification_2.8.docx` | Report with each question, its query and its verification |
 
-To run the queries, keep the three OWL and XML files in the same folder and open `obib-examples.owl` in Protégé.
-
 ## Repository
 This repository exists to provide clear traceability and tracked changes for the ontology's development. Commits should include descriptive messages, and this changelog will be updated to reflect the differences between versions as work progresses.

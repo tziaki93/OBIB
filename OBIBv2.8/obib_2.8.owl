@@ -3570,6 +3570,30 @@ Additionally, a set of organizational entities was compiled to describe networks
         <Class abbreviatedIRI="obo:OBIB_0002241"/>
     </Declaration>
     <Declaration>
+        <Class abbreviatedIRI="obo:OBIB_0002242"/>
+    </Declaration>
+    <Declaration>
+        <Class abbreviatedIRI="obo:OBIB_0002243"/>
+    </Declaration>
+    <Declaration>
+        <Class abbreviatedIRI="obo:OBIB_0002244"/>
+    </Declaration>
+    <Declaration>
+        <Class abbreviatedIRI="obo:OBIB_0002245"/>
+    </Declaration>
+    <Declaration>
+        <Class abbreviatedIRI="obo:OBIB_0002246"/>
+    </Declaration>
+    <Declaration>
+        <Class abbreviatedIRI="obo:OBIB_0002247"/>
+    </Declaration>
+    <Declaration>
+        <Class abbreviatedIRI="obo:OBIB_0002248"/>
+    </Declaration>
+    <Declaration>
+        <Class abbreviatedIRI="obo:OBIB_0002249"/>
+    </Declaration>
+    <Declaration>
         <Class abbreviatedIRI="obo:OBI_0000011"/>
     </Declaration>
     <Declaration>
@@ -17465,6 +17489,38 @@ Additionally, a set of organizational entities was compiled to describe networks
         </ObjectSomeValuesFrom>
     </SubClassOf>
     <SubClassOf>
+        <Class abbreviatedIRI="obo:OBIB_0002242"/>
+        <Class abbreviatedIRI="obo:OBIB_0002180"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class abbreviatedIRI="obo:OBIB_0002243"/>
+        <Class abbreviatedIRI="obo:OBIB_0002180"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class abbreviatedIRI="obo:OBIB_0002244"/>
+        <Class abbreviatedIRI="obo:OBIB_0002180"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class abbreviatedIRI="obo:OBIB_0002245"/>
+        <Class abbreviatedIRI="obo:OBIB_0002180"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class abbreviatedIRI="obo:OBIB_0002246"/>
+        <Class abbreviatedIRI="obo:OBIB_0002180"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class abbreviatedIRI="obo:OBIB_0002247"/>
+        <Class abbreviatedIRI="obo:OBIB_0002180"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class abbreviatedIRI="obo:OBIB_0002248"/>
+        <Class abbreviatedIRI="obo:OBIB_0002180"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class abbreviatedIRI="obo:OBIB_0002249"/>
+        <Class abbreviatedIRI="obo:OBIB_0002180"/>
+    </SubClassOf>
+    <SubClassOf>
         <Class abbreviatedIRI="obo:OBI_0000011"/>
         <Class abbreviatedIRI="obo:BFO_0000015"/>
     </SubClassOf>
@@ -22806,34 +22862,6 @@ Additionally, a set of organizational entities was compiled to describe networks
         <NamedIndividual abbreviatedIRI="obo:IAO_0000428"/>
     </ClassAssertion>
     <ClassAssertion>
-        <Class abbreviatedIRI="obo:OBIB_0002180"/>
-        <NamedIndividual abbreviatedIRI="obo:OBIB_0002078"/>
-    </ClassAssertion>
-    <ClassAssertion>
-        <Class abbreviatedIRI="obo:OBIB_0002180"/>
-        <NamedIndividual abbreviatedIRI="obo:OBIB_0002079"/>
-    </ClassAssertion>
-    <ClassAssertion>
-        <Class abbreviatedIRI="obo:OBIB_0002180"/>
-        <NamedIndividual abbreviatedIRI="obo:OBIB_0002080"/>
-    </ClassAssertion>
-    <ClassAssertion>
-        <Class abbreviatedIRI="obo:OBIB_0002180"/>
-        <NamedIndividual abbreviatedIRI="obo:OBIB_0002081"/>
-    </ClassAssertion>
-    <ClassAssertion>
-        <Class abbreviatedIRI="obo:OBIB_0002180"/>
-        <NamedIndividual abbreviatedIRI="obo:OBIB_0002082"/>
-    </ClassAssertion>
-    <ClassAssertion>
-        <Class abbreviatedIRI="obo:OBIB_0002180"/>
-        <NamedIndividual abbreviatedIRI="obo:OBIB_0002083"/>
-    </ClassAssertion>
-    <ClassAssertion>
-        <Class abbreviatedIRI="obo:OBIB_0002180"/>
-        <NamedIndividual abbreviatedIRI="obo:OBIB_0002084"/>
-    </ClassAssertion>
-    <ClassAssertion>
         <Class abbreviatedIRI="obo:OBIB_0002015"/>
         <NamedIndividual abbreviatedIRI="obo:OBIB_0002097"/>
     </ClassAssertion>
@@ -22916,10 +22944,6 @@ Additionally, a set of organizational entities was compiled to describe networks
     <ClassAssertion>
         <Class abbreviatedIRI="obo:OBIB_0002055"/>
         <NamedIndividual abbreviatedIRI="obo:OBIB_0002219"/>
-    </ClassAssertion>
-    <ClassAssertion>
-        <Class abbreviatedIRI="obo:OBIB_0002180"/>
-        <NamedIndividual abbreviatedIRI="obo:OBIB_0002221"/>
     </ClassAssertion>
     <ClassAssertion>
         <Class abbreviatedIRI="obo:OBIB_0002017"/>
@@ -56926,6 +56950,126 @@ https://en.wikipedia.org/wiki/Medical_record</Literal>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
         <AbbreviatedIRI>obo:OBIB_0002241</AbbreviatedIRI>
         <Literal xml:lang="en">collection name</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="obo:IAO_0000115"/>
+        <AbbreviatedIRI>obo:OBIB_0002242</AbbreviatedIRI>
+        <Literal>A use and access condition that states whether the samples or data of a collection may be used for commercial purposes.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="obo:IAO_0000117"/>
+        <AbbreviatedIRI>obo:OBIB_0002242</AbbreviatedIRI>
+        <Literal>forth</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <AbbreviatedIRI>obo:OBIB_0002242</AbbreviatedIRI>
+        <Literal xml:lang="en">commercial use condition</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="obo:IAO_0000115"/>
+        <AbbreviatedIRI>obo:OBIB_0002243</AbbreviatedIRI>
+        <Literal>A use and access condition that states that access to the samples or data requires a collaboration with the holder of the collection.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="obo:IAO_0000117"/>
+        <AbbreviatedIRI>obo:OBIB_0002243</AbbreviatedIRI>
+        <Literal>forth</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <AbbreviatedIRI>obo:OBIB_0002243</AbbreviatedIRI>
+        <Literal xml:lang="en">collaboration condition</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="obo:IAO_0000115"/>
+        <AbbreviatedIRI>obo:OBIB_0002244</AbbreviatedIRI>
+        <Literal>A use and access condition that restricts the use of the samples or data to specific research purposes.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="obo:IAO_0000117"/>
+        <AbbreviatedIRI>obo:OBIB_0002244</AbbreviatedIRI>
+        <Literal>forth</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <AbbreviatedIRI>obo:OBIB_0002244</AbbreviatedIRI>
+        <Literal xml:lang="en">specific research use condition</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="obo:IAO_0000115"/>
+        <AbbreviatedIRI>obo:OBIB_0002245</AbbreviatedIRI>
+        <Literal>A use and access condition that states whether genetic data may be generated from or used together with the samples or data.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="obo:IAO_0000117"/>
+        <AbbreviatedIRI>obo:OBIB_0002245</AbbreviatedIRI>
+        <Literal>forth</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <AbbreviatedIRI>obo:OBIB_0002245</AbbreviatedIRI>
+        <Literal xml:lang="en">genetic data use condition</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="obo:IAO_0000115"/>
+        <AbbreviatedIRI>obo:OBIB_0002246</AbbreviatedIRI>
+        <Literal>A use and access condition that states whether the samples or data may be accessed from or transferred outside the European Union.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="obo:IAO_0000117"/>
+        <AbbreviatedIRI>obo:OBIB_0002246</AbbreviatedIRI>
+        <Literal>forth</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <AbbreviatedIRI>obo:OBIB_0002246</AbbreviatedIRI>
+        <Literal xml:lang="en">outside EU access condition</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="obo:IAO_0000115"/>
+        <AbbreviatedIRI>obo:OBIB_0002247</AbbreviatedIRI>
+        <Literal>A use and access condition that states whether the samples may be used for xenografts.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="obo:IAO_0000117"/>
+        <AbbreviatedIRI>obo:OBIB_0002247</AbbreviatedIRI>
+        <Literal>forth</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <AbbreviatedIRI>obo:OBIB_0002247</AbbreviatedIRI>
+        <Literal xml:lang="en">xenograft condition</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="obo:IAO_0000115"/>
+        <AbbreviatedIRI>obo:OBIB_0002248</AbbreviatedIRI>
+        <Literal>A use and access condition that states whether the samples may be used in animal work other than xenografts.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="obo:IAO_0000117"/>
+        <AbbreviatedIRI>obo:OBIB_0002248</AbbreviatedIRI>
+        <Literal>forth</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <AbbreviatedIRI>obo:OBIB_0002248</AbbreviatedIRI>
+        <Literal xml:lang="en">other animal work condition</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="obo:IAO_0000115"/>
+        <AbbreviatedIRI>obo:OBIB_0002249</AbbreviatedIRI>
+        <Literal>A use and access condition that is not covered by the other MIABIS values.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="obo:IAO_0000117"/>
+        <AbbreviatedIRI>obo:OBIB_0002249</AbbreviatedIRI>
+        <Literal>forth</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <AbbreviatedIRI>obo:OBIB_0002249</AbbreviatedIRI>
+        <Literal xml:lang="en">other use and access condition</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="obo:IAO_0000111"/>

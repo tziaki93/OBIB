@@ -11,9 +11,6 @@ Version 2.8 implements the requirements of MIABIS Core 3.0 and its individual le
 | OMIABIS (2013) | MIABIS v1 | 249 | 64 | 34 | |
 | OBIB (2016) | MIABIS v2 | 516 | 83 | | 1172 |
 | OBIB (2023) | MIABIS v2 | 1804 | 93 | 226 | 17807 |
-| OBIB (2026) | MIABIS v2.1 | 1844 | 108 | 226 | 18117 |
-| OBIB (2026) | MIABIS v2.2 | 1868 | 206 | 226 | 18346 |
-| OBIB (2026) | MIABIS v2.3 | 1926 | 203 | 267 | 18893 |
 | OBIB 2.8 (2026) | MIABIS v3 | 1937 | 116 | 262 | 18731 |
 
 Counts for version 2.8 were computed with ROBOT and exclude the example individuals.

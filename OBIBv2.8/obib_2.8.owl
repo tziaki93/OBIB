@@ -3237,9 +3237,6 @@ Additionally, a set of organizational entities was compiled to describe networks
         <Class abbreviatedIRI="obo:OBIB_0002043"/>
     </Declaration>
     <Declaration>
-        <Class abbreviatedIRI="obo:OBIB_0002044"/>
-    </Declaration>
-    <Declaration>
         <Class abbreviatedIRI="obo:OBIB_0002045"/>
     </Declaration>
     <Declaration>
@@ -3273,25 +3270,13 @@ Additionally, a set of organizational entities was compiled to describe networks
         <Class abbreviatedIRI="obo:OBIB_0002057"/>
     </Declaration>
     <Declaration>
-        <Class abbreviatedIRI="obo:OBIB_0002059"/>
-    </Declaration>
-    <Declaration>
         <Class abbreviatedIRI="obo:OBIB_0002060"/>
     </Declaration>
     <Declaration>
         <Class abbreviatedIRI="obo:OBIB_0002073"/>
     </Declaration>
     <Declaration>
-        <Class abbreviatedIRI="obo:OBIB_0002074"/>
-    </Declaration>
-    <Declaration>
         <Class abbreviatedIRI="obo:OBIB_0002075"/>
-    </Declaration>
-    <Declaration>
-        <Class abbreviatedIRI="obo:OBIB_0002076"/>
-    </Declaration>
-    <Declaration>
-        <Class abbreviatedIRI="obo:OBIB_0002077"/>
     </Declaration>
     <Declaration>
         <Class abbreviatedIRI="obo:OBIB_0002085"/>
@@ -3456,9 +3441,6 @@ Additionally, a set of organizational entities was compiled to describe networks
         <Class abbreviatedIRI="obo:OBIB_0002180"/>
     </Declaration>
     <Declaration>
-        <Class abbreviatedIRI="obo:OBIB_0002181"/>
-    </Declaration>
-    <Declaration>
         <Class abbreviatedIRI="obo:OBIB_0002186"/>
     </Declaration>
     <Declaration>
@@ -3574,6 +3556,18 @@ Additionally, a set of organizational entities was compiled to describe networks
     </Declaration>
     <Declaration>
         <Class abbreviatedIRI="obo:OBIB_0002236"/>
+    </Declaration>
+    <Declaration>
+        <Class abbreviatedIRI="obo:OBIB_0002237"/>
+    </Declaration>
+    <Declaration>
+        <Class abbreviatedIRI="obo:OBIB_0002238"/>
+    </Declaration>
+    <Declaration>
+        <Class abbreviatedIRI="obo:OBIB_0002239"/>
+    </Declaration>
+    <Declaration>
+        <Class abbreviatedIRI="obo:OBIB_0002241"/>
     </Declaration>
     <Declaration>
         <Class abbreviatedIRI="obo:OBI_0000011"/>
@@ -6027,9 +6021,6 @@ Additionally, a set of organizational entities was compiled to describe networks
         <ObjectProperty abbreviatedIRI="obo:OBIB_0002066"/>
     </Declaration>
     <Declaration>
-        <ObjectProperty abbreviatedIRI="obo:OBIB_0002069"/>
-    </Declaration>
-    <Declaration>
         <ObjectProperty abbreviatedIRI="obo:OBIB_0002070"/>
     </Declaration>
     <Declaration>
@@ -6043,6 +6034,9 @@ Additionally, a set of organizational entities was compiled to describe networks
     </Declaration>
     <Declaration>
         <ObjectProperty abbreviatedIRI="obo:OBIB_0002194"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty abbreviatedIRI="obo:OBIB_0002240"/>
     </Declaration>
     <Declaration>
         <ObjectProperty abbreviatedIRI="obo:OBI_0000107"/>
@@ -6348,18 +6342,6 @@ Additionally, a set of organizational entities was compiled to describe networks
         <NamedIndividual abbreviatedIRI="obo:OBIB_0002111"/>
     </Declaration>
     <Declaration>
-        <NamedIndividual abbreviatedIRI="obo:OBIB_0002123"/>
-    </Declaration>
-    <Declaration>
-        <NamedIndividual abbreviatedIRI="obo:OBIB_0002126"/>
-    </Declaration>
-    <Declaration>
-        <NamedIndividual abbreviatedIRI="obo:OBIB_0002127"/>
-    </Declaration>
-    <Declaration>
-        <NamedIndividual abbreviatedIRI="obo:OBIB_0002128"/>
-    </Declaration>
-    <Declaration>
         <NamedIndividual abbreviatedIRI="obo:OBIB_0002129"/>
     </Declaration>
     <Declaration>
@@ -6399,9 +6381,6 @@ Additionally, a set of organizational entities was compiled to describe networks
         <NamedIndividual abbreviatedIRI="obo:OBIB_0002215"/>
     </Declaration>
     <Declaration>
-        <NamedIndividual abbreviatedIRI="obo:OBIB_0002216"/>
-    </Declaration>
-    <Declaration>
         <NamedIndividual abbreviatedIRI="obo:OBIB_0002217"/>
     </Declaration>
     <Declaration>
@@ -6409,9 +6388,6 @@ Additionally, a set of organizational entities was compiled to describe networks
     </Declaration>
     <Declaration>
         <NamedIndividual abbreviatedIRI="obo:OBIB_0002219"/>
-    </Declaration>
-    <Declaration>
-        <NamedIndividual abbreviatedIRI="obo:OBIB_0002220"/>
     </Declaration>
     <Declaration>
         <NamedIndividual abbreviatedIRI="obo:OBIB_0002221"/>
@@ -8502,6 +8478,22 @@ Additionally, a set of organizational entities was compiled to describe networks
             <ObjectSomeValuesFrom>
                 <ObjectProperty abbreviatedIRI="obo:IAO_0020012"/>
                 <Class abbreviatedIRI="obo:OBIB_0002047"/>
+            </ObjectSomeValuesFrom>
+        </ObjectIntersectionOf>
+    </EquivalentClasses>
+    <EquivalentClasses>
+        <Class abbreviatedIRI="obo:OBIB_0002239"/>
+        <ObjectIntersectionOf>
+            <Class abbreviatedIRI="obo:OBI_0100026"/>
+            <ObjectSomeValuesFrom>
+                <ObjectProperty abbreviatedIRI="obo:RO_0000053"/>
+                <ObjectIntersectionOf>
+                    <Class abbreviatedIRI="obo:BFO_0000023"/>
+                    <ObjectSomeValuesFrom>
+                        <ObjectProperty abbreviatedIRI="obo:BFO_0000054"/>
+                        <Class abbreviatedIRI="obo:OBI_0000659"/>
+                    </ObjectSomeValuesFrom>
+                </ObjectIntersectionOf>
             </ObjectSomeValuesFrom>
         </ObjectIntersectionOf>
     </EquivalentClasses>
@@ -16216,7 +16208,7 @@ Additionally, a set of organizational entities was compiled to describe networks
         <Class abbreviatedIRI="obo:OBIB_0000691"/>
         <ObjectSomeValuesFrom>
             <ObjectProperty abbreviatedIRI="obo:BFO_0000050"/>
-            <Class abbreviatedIRI="obo:OBIB_0002059"/>
+            <Class abbreviatedIRI="obo:OBI_0500000"/>
         </ObjectSomeValuesFrom>
     </SubClassOf>
     <SubClassOf>
@@ -16227,7 +16219,7 @@ Additionally, a set of organizational entities was compiled to describe networks
         <Class abbreviatedIRI="obo:OBIB_0000692"/>
         <ObjectSomeValuesFrom>
             <ObjectProperty abbreviatedIRI="obo:BFO_0000050"/>
-            <Class abbreviatedIRI="obo:OBIB_0002059"/>
+            <Class abbreviatedIRI="obo:OBI_0500000"/>
         </ObjectSomeValuesFrom>
     </SubClassOf>
     <SubClassOf>
@@ -16620,20 +16612,6 @@ Additionally, a set of organizational entities was compiled to describe networks
         <Class abbreviatedIRI="obo:NCBITaxon_9606"/>
     </SubClassOf>
     <SubClassOf>
-        <Class abbreviatedIRI="obo:OBIB_0000728"/>
-        <ObjectSomeValuesFrom>
-            <ObjectProperty abbreviatedIRI="obo:OBIB_0002019"/>
-            <Class abbreviatedIRI="obo:OBIB_0002201"/>
-        </ObjectSomeValuesFrom>
-    </SubClassOf>
-    <SubClassOf>
-        <Class abbreviatedIRI="obo:OBIB_0000728"/>
-        <ObjectSomeValuesFrom>
-            <ObjectProperty abbreviatedIRI="obo:OBIB_0002025"/>
-            <Class abbreviatedIRI="obo:PATO_0000047"/>
-        </ObjectSomeValuesFrom>
-    </SubClassOf>
-    <SubClassOf>
         <Class abbreviatedIRI="obo:OBIB_0000729"/>
         <Class abbreviatedIRI="obo:OBI_0000011"/>
     </SubClassOf>
@@ -16764,17 +16742,6 @@ Additionally, a set of organizational entities was compiled to describe networks
         <Class abbreviatedIRI="obo:OBIB_0000632"/>
     </SubClassOf>
     <SubClassOf>
-        <Class abbreviatedIRI="obo:OBIB_0002044"/>
-        <Class abbreviatedIRI="obo:OBI_0000272"/>
-    </SubClassOf>
-    <SubClassOf>
-        <Class abbreviatedIRI="obo:OBIB_0002044"/>
-        <ObjectSomeValuesFrom>
-            <ObjectProperty abbreviatedIRI="obo:OBIB_0002069"/>
-            <Class abbreviatedIRI="obo:OBIB_0002075"/>
-        </ObjectSomeValuesFrom>
-    </SubClassOf>
-    <SubClassOf>
         <Class abbreviatedIRI="obo:OBIB_0002045"/>
         <Class abbreviatedIRI="obo:IAO_0000030"/>
     </SubClassOf>
@@ -16794,7 +16761,7 @@ Additionally, a set of organizational entities was compiled to describe networks
     </SubClassOf>
     <SubClassOf>
         <Class abbreviatedIRI="obo:OBIB_0002047"/>
-        <Class abbreviatedIRI="obo:BFO_0000027"/>
+        <Class abbreviatedIRI="obo:OBI_0000245"/>
     </SubClassOf>
     <SubClassOf>
         <Class abbreviatedIRI="obo:OBIB_0002047"/>
@@ -16877,24 +16844,6 @@ Additionally, a set of organizational entities was compiled to describe networks
         <Class abbreviatedIRI="obo:OBIB_0002060"/>
     </SubClassOf>
     <SubClassOf>
-        <Class abbreviatedIRI="obo:OBIB_0002059"/>
-        <Class abbreviatedIRI="obo:IAO_0000104"/>
-    </SubClassOf>
-    <SubClassOf>
-        <Class abbreviatedIRI="obo:OBIB_0002059"/>
-        <ObjectSomeValuesFrom>
-            <ObjectProperty abbreviatedIRI="obo:BFO_0000051"/>
-            <Class abbreviatedIRI="obo:OBI_0000272"/>
-        </ObjectSomeValuesFrom>
-    </SubClassOf>
-    <SubClassOf>
-        <Class abbreviatedIRI="obo:OBIB_0002059"/>
-        <ObjectSomeValuesFrom>
-            <ObjectProperty abbreviatedIRI="obo:IAO_0000136"/>
-            <Class abbreviatedIRI="obo:OBIB_0002073"/>
-        </ObjectSomeValuesFrom>
-    </SubClassOf>
-    <SubClassOf>
         <Class abbreviatedIRI="obo:OBIB_0002060"/>
         <Class abbreviatedIRI="obo:OBI_2000009"/>
     </SubClassOf>
@@ -16929,10 +16878,6 @@ Additionally, a set of organizational entities was compiled to describe networks
         </ObjectSomeValuesFrom>
     </SubClassOf>
     <SubClassOf>
-        <Class abbreviatedIRI="obo:OBIB_0002074"/>
-        <Class abbreviatedIRI="obo:OBIB_0002181"/>
-    </SubClassOf>
-    <SubClassOf>
         <Class abbreviatedIRI="obo:OBIB_0002075"/>
         <Class abbreviatedIRI="obo:IAO_0000030"/>
     </SubClassOf>
@@ -16950,7 +16895,7 @@ Additionally, a set of organizational entities was compiled to describe networks
         <Class abbreviatedIRI="obo:OBIB_0002075"/>
         <ObjectSomeValuesFrom>
             <ObjectProperty abbreviatedIRI="obo:OBIB_0002019"/>
-            <Class abbreviatedIRI="obo:OBIB_0000001"/>
+            <Class abbreviatedIRI="obo:OBIB_0002238"/>
         </ObjectSomeValuesFrom>
     </SubClassOf>
     <SubClassOf>
@@ -16970,14 +16915,6 @@ Additionally, a set of organizational entities was compiled to describe networks
             </ObjectInverseOf>
             <Class abbreviatedIRI="obo:OBIB_0000648"/>
         </ObjectSomeValuesFrom>
-    </SubClassOf>
-    <SubClassOf>
-        <Class abbreviatedIRI="obo:OBIB_0002076"/>
-        <Class abbreviatedIRI="obo:OBIB_0002181"/>
-    </SubClassOf>
-    <SubClassOf>
-        <Class abbreviatedIRI="obo:OBIB_0002077"/>
-        <Class abbreviatedIRI="obo:OBIB_0002181"/>
     </SubClassOf>
     <SubClassOf>
         <Class abbreviatedIRI="obo:OBIB_0002085"/>
@@ -17261,22 +17198,6 @@ Additionally, a set of organizational entities was compiled to describe networks
         </ObjectUnionOf>
     </SubClassOf>
     <SubClassOf>
-        <Class abbreviatedIRI="obo:OBIB_0002181"/>
-        <Class abbreviatedIRI="obo:IAO_0000027"/>
-    </SubClassOf>
-    <SubClassOf>
-        <Class abbreviatedIRI="obo:OBIB_0002181"/>
-        <ObjectSomeValuesFrom>
-            <ObjectProperty abbreviatedIRI="obo:IAO_0000136"/>
-            <ObjectUnionOf>
-                <Class abbreviatedIRI="obo:OBIB_0002073"/>
-                <Class abbreviatedIRI="obo:OBIB_0002075"/>
-                <Class abbreviatedIRI="obo:OBI_0100026"/>
-                <Class abbreviatedIRI="obo:OBI_0100051"/>
-            </ObjectUnionOf>
-        </ObjectSomeValuesFrom>
-    </SubClassOf>
-    <SubClassOf>
         <Class abbreviatedIRI="obo:OBIB_0002186"/>
         <Class abbreviatedIRI="obo:OBI_2000009"/>
     </SubClassOf>
@@ -17490,6 +17411,57 @@ Additionally, a set of organizational entities was compiled to describe networks
         <ObjectSomeValuesFrom>
             <ObjectProperty abbreviatedIRI="obo:IAO_0000136"/>
             <Class abbreviatedIRI="obo:OBI_0002076"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class abbreviatedIRI="obo:OBIB_0002237"/>
+        <Class abbreviatedIRI="obo:IAO_0020000"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class abbreviatedIRI="obo:OBIB_0002237"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty abbreviatedIRI="obo:IAO_0020012"/>
+            <Class abbreviatedIRI="obo:OBIB_0002073"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class abbreviatedIRI="obo:OBIB_0002238"/>
+        <Class abbreviatedIRI="obo:IAO_0020000"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class abbreviatedIRI="obo:OBIB_0002238"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty abbreviatedIRI="obo:IAO_0020012"/>
+            <Class abbreviatedIRI="obo:OBIB_0002075"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class abbreviatedIRI="obo:OBIB_0002239"/>
+        <Class abbreviatedIRI="obo:OBI_0100026"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class abbreviatedIRI="obo:OBIB_0002239"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty abbreviatedIRI="obo:OBIB_0002019"/>
+            <Class abbreviatedIRI="obo:OBIB_0002201"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class abbreviatedIRI="obo:OBIB_0002239"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty abbreviatedIRI="obo:OBIB_0002025"/>
+            <Class abbreviatedIRI="obo:PATO_0000047"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class abbreviatedIRI="obo:OBIB_0002241"/>
+        <Class abbreviatedIRI="obo:IAO_0020000"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class abbreviatedIRI="obo:OBIB_0002241"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty abbreviatedIRI="obo:IAO_0020012"/>
+            <Class abbreviatedIRI="obo:OBIB_0002075"/>
         </ObjectSomeValuesFrom>
     </SubClassOf>
     <SubClassOf>
@@ -22874,38 +22846,6 @@ Additionally, a set of organizational entities was compiled to describe networks
         <NamedIndividual abbreviatedIRI="obo:OBIB_0002111"/>
     </ClassAssertion>
     <ClassAssertion>
-        <Class abbreviatedIRI="obo:OBIB_0002044"/>
-        <NamedIndividual abbreviatedIRI="obo:OBIB_0002123"/>
-    </ClassAssertion>
-    <ClassAssertion>
-        <Class abbreviatedIRI="obo:OBIB_0002059"/>
-        <NamedIndividual abbreviatedIRI="obo:OBIB_0002123"/>
-    </ClassAssertion>
-    <ClassAssertion>
-        <Class abbreviatedIRI="obo:OBIB_0002044"/>
-        <NamedIndividual abbreviatedIRI="obo:OBIB_0002126"/>
-    </ClassAssertion>
-    <ClassAssertion>
-        <Class abbreviatedIRI="obo:OBIB_0002059"/>
-        <NamedIndividual abbreviatedIRI="obo:OBIB_0002126"/>
-    </ClassAssertion>
-    <ClassAssertion>
-        <Class abbreviatedIRI="obo:OBIB_0002044"/>
-        <NamedIndividual abbreviatedIRI="obo:OBIB_0002127"/>
-    </ClassAssertion>
-    <ClassAssertion>
-        <Class abbreviatedIRI="obo:OBIB_0002059"/>
-        <NamedIndividual abbreviatedIRI="obo:OBIB_0002127"/>
-    </ClassAssertion>
-    <ClassAssertion>
-        <Class abbreviatedIRI="obo:OBIB_0002044"/>
-        <NamedIndividual abbreviatedIRI="obo:OBIB_0002128"/>
-    </ClassAssertion>
-    <ClassAssertion>
-        <Class abbreviatedIRI="obo:OBIB_0002059"/>
-        <NamedIndividual abbreviatedIRI="obo:OBIB_0002128"/>
-    </ClassAssertion>
-    <ClassAssertion>
         <Class abbreviatedIRI="obo:OBIB_0002045"/>
         <NamedIndividual abbreviatedIRI="obo:OBIB_0002129"/>
     </ClassAssertion>
@@ -22966,10 +22906,6 @@ Additionally, a set of organizational entities was compiled to describe networks
         <NamedIndividual abbreviatedIRI="obo:OBIB_0002215"/>
     </ClassAssertion>
     <ClassAssertion>
-        <Class abbreviatedIRI="obo:OBIB_0002044"/>
-        <NamedIndividual abbreviatedIRI="obo:OBIB_0002216"/>
-    </ClassAssertion>
-    <ClassAssertion>
         <Class abbreviatedIRI="obo:OBIB_0002045"/>
         <NamedIndividual abbreviatedIRI="obo:OBIB_0002217"/>
     </ClassAssertion>
@@ -22980,10 +22916,6 @@ Additionally, a set of organizational entities was compiled to describe networks
     <ClassAssertion>
         <Class abbreviatedIRI="obo:OBIB_0002055"/>
         <NamedIndividual abbreviatedIRI="obo:OBIB_0002219"/>
-    </ClassAssertion>
-    <ClassAssertion>
-        <Class abbreviatedIRI="obo:OBIB_0002059"/>
-        <NamedIndividual abbreviatedIRI="obo:OBIB_0002220"/>
     </ClassAssertion>
     <ClassAssertion>
         <Class abbreviatedIRI="obo:OBIB_0002180"/>
@@ -24294,11 +24226,15 @@ Additionally, a set of organizational entities was compiled to describe networks
     </ObjectPropertyDomain>
     <ObjectPropertyDomain>
         <ObjectProperty abbreviatedIRI="obo:OBIB_0002184"/>
-        <Class abbreviatedIRI="obo:OBIB_0000728"/>
+        <Class abbreviatedIRI="obo:OBIB_0002239"/>
     </ObjectPropertyDomain>
     <ObjectPropertyDomain>
         <ObjectProperty abbreviatedIRI="obo:OBIB_0002194"/>
-        <Class abbreviatedIRI="obo:OBIB_0000728"/>
+        <Class abbreviatedIRI="obo:OBIB_0002239"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty abbreviatedIRI="obo:OBIB_0002240"/>
+        <Class abbreviatedIRI="obo:OBIB_0002075"/>
     </ObjectPropertyDomain>
     <ObjectPropertyDomain>
         <ObjectProperty abbreviatedIRI="obo:RO_0000056"/>
@@ -24466,6 +24402,10 @@ Additionally, a set of organizational entities was compiled to describe networks
     <ObjectPropertyRange>
         <ObjectProperty abbreviatedIRI="obo:OBIB_0002194"/>
         <Class abbreviatedIRI="obo:IAO_0000100"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty abbreviatedIRI="obo:OBIB_0002240"/>
+        <Class abbreviatedIRI="obo:OBIB_0002047"/>
     </ObjectPropertyRange>
     <ObjectPropertyRange>
         <ObjectProperty abbreviatedIRI="obo:RO_0000053"/>
@@ -36363,7 +36303,7 @@ No imports</Literal>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
         <AbbreviatedIRI>obo:OBIB_0000001</AbbreviatedIRI>
-        <Literal xml:lang="en">collection identifier</Literal>
+        <Literal xml:lang="en">sample collection identifier</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="obo:IAO_0000115"/>
@@ -54964,26 +54904,6 @@ https://en.wikipedia.org/wiki/Medical_record</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="obo:IAO_0000115"/>
-        <AbbreviatedIRI>obo:OBIB_0002044</AbbreviatedIRI>
-        <Literal>The overall design of the collection that explains how the collection was/is built up.</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="obo:IAO_0000117"/>
-        <AbbreviatedIRI>obo:OBIB_0002044</AbbreviatedIRI>
-        <Literal>forth</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
-        <AbbreviatedIRI>obo:OBIB_0002044</AbbreviatedIRI>
-        <Literal>Case-control, Cross-sectional, Longitudinal cohort, Twin-study, Quality control study, Population-based cohort, Disease-specific cohort, Birth cohort, Microbial collection (if applicable with resistance data), Reference collection, Rare disease collection, Other.</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
-        <AbbreviatedIRI>obo:OBIB_0002044</AbbreviatedIRI>
-        <Literal xml:lang="en">collection design</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="obo:IAO_0000115"/>
         <AbbreviatedIRI>obo:OBIB_0002045</AbbreviatedIRI>
         <Literal>The state of the collection or research resource functions.</Literal>
     </AnnotationAssertion>
@@ -55173,21 +55093,6 @@ https://en.wikipedia.org/wiki/Medical_record</Literal>
         <Literal xml:lang="en">ascites fluid</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="obo:IAO_0000115"/>
-        <AbbreviatedIRI>obo:OBIB_0002059</AbbreviatedIRI>
-        <Literal>The overall design of the collection that explains how the collection was/is built up.</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="obo:IAO_0000117"/>
-        <AbbreviatedIRI>obo:OBIB_0002059</AbbreviatedIRI>
-        <Literal>forth</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
-        <AbbreviatedIRI>obo:OBIB_0002059</AbbreviatedIRI>
-        <Literal xml:lang="en">research resource design</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
         <AbbreviatedIRI>obo:OBIB_0002060</AbbreviatedIRI>
         <Literal xml:lang="en">body cavity fluid</Literal>
@@ -55216,11 +55121,6 @@ https://en.wikipedia.org/wiki/Medical_record</Literal>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
         <AbbreviatedIRI>obo:OBIB_0002066</AbbreviatedIRI>
         <Literal xml:lang="en">has country code</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
-        <AbbreviatedIRI>obo:OBIB_0002069</AbbreviatedIRI>
-        <Literal xml:lang="en">designed</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
@@ -55259,26 +55159,6 @@ https://en.wikipedia.org/wiki/Medical_record</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="obo:IAO_0000115"/>
-        <AbbreviatedIRI>obo:OBIB_0002074</AbbreviatedIRI>
-        <Literal>A non-human living organism that has membranous cell walls, requires oxygen and organic foods, and is capable of voluntary movement, as distinguished from a plant or mineral. EXAMPLE(S): dog, cat, mouse, microorganism.</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="obo:IAO_0000117"/>
-        <AbbreviatedIRI>obo:OBIB_0002074</AbbreviatedIRI>
-        <Literal>forth</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="obo:IAO_0000119"/>
-        <AbbreviatedIRI>obo:OBIB_0002074</AbbreviatedIRI>
-        <Literal>http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl#C14182</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
-        <AbbreviatedIRI>obo:OBIB_0002074</AbbreviatedIRI>
-        <Literal xml:lang="en">animal</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="obo:IAO_0000115"/>
         <AbbreviatedIRI>obo:OBIB_0002075</AbbreviatedIRI>
         <Literal>A set of samples and/or data items collected and/or derived in a common context, stored under a common stewardship, and available for future research.</Literal>
     </AnnotationAssertion>
@@ -55301,46 +55181,6 @@ https://en.wikipedia.org/wiki/Medical_record</Literal>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
         <AbbreviatedIRI>obo:OBIB_0002075</AbbreviatedIRI>
         <Literal xml:lang="en">collection</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="obo:IAO_0000115"/>
-        <AbbreviatedIRI>obo:OBIB_0002076</AbbreviatedIRI>
-        <Literal>The bipedal primate mammal, Homo sapiens; belonging to man or mankind; pertaining to man or to the race of man; use of man as experimental subject or unit of analysis in research.</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="obo:IAO_0000117"/>
-        <AbbreviatedIRI>obo:OBIB_0002076</AbbreviatedIRI>
-        <Literal>forth</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="obo:IAO_0000119"/>
-        <AbbreviatedIRI>obo:OBIB_0002076</AbbreviatedIRI>
-        <Literal>http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl#C14225</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
-        <AbbreviatedIRI>obo:OBIB_0002076</AbbreviatedIRI>
-        <Literal xml:lang="en">human</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="obo:IAO_0000115"/>
-        <AbbreviatedIRI>obo:OBIB_0002077</AbbreviatedIRI>
-        <Literal>The totality of surrounding conditions.</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="obo:IAO_0000117"/>
-        <AbbreviatedIRI>obo:OBIB_0002077</AbbreviatedIRI>
-        <Literal>forth</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="obo:IAO_0000119"/>
-        <AbbreviatedIRI>obo:OBIB_0002077</AbbreviatedIRI>
-        <Literal>http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl#C16551</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
-        <AbbreviatedIRI>obo:OBIB_0002077</AbbreviatedIRI>
-        <Literal xml:lang="en">environment</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
@@ -55846,26 +55686,6 @@ https://en.wikipedia.org/wiki/Medical_record</Literal>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
         <AbbreviatedIRI>obo:OBIB_0002116</AbbreviatedIRI>
         <Literal xml:lang="en">archeological collection</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
-        <AbbreviatedIRI>obo:OBIB_0002123</AbbreviatedIRI>
-        <Literal xml:lang="en">Reference collection</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
-        <AbbreviatedIRI>obo:OBIB_0002126</AbbreviatedIRI>
-        <Literal xml:lang="en">disease collection</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
-        <AbbreviatedIRI>obo:OBIB_0002127</AbbreviatedIRI>
-        <Literal xml:lang="en">Microbial collection</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
-        <AbbreviatedIRI>obo:OBIB_0002128</AbbreviatedIRI>
-        <Literal xml:lang="en">Rare</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
@@ -56443,26 +56263,6 @@ https://en.wikipedia.org/wiki/Medical_record</Literal>
         <Literal xml:lang="en">use and access conditions</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="obo:IAO_0000115"/>
-        <AbbreviatedIRI>obo:OBIB_0002181</AbbreviatedIRI>
-        <Literal>The source from which the samples were collected or isolated.</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="obo:IAO_0000117"/>
-        <AbbreviatedIRI>obo:OBIB_0002181</AbbreviatedIRI>
-        <Literal>forth</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
-        <AbbreviatedIRI>obo:OBIB_0002181</AbbreviatedIRI>
-        <Literal>Human, Animal, Environment.</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
-        <AbbreviatedIRI>obo:OBIB_0002181</AbbreviatedIRI>
-        <Literal xml:lang="en">sample source</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
         <AbbreviatedIRI>obo:OBIB_0002182</AbbreviatedIRI>
         <Literal xml:lang="en">collected at</Literal>
@@ -56894,11 +56694,6 @@ https://en.wikipedia.org/wiki/Medical_record</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
-        <AbbreviatedIRI>obo:OBIB_0002216</AbbreviatedIRI>
-        <Literal xml:lang="en">Other (collection design)</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
         <AbbreviatedIRI>obo:OBIB_0002217</AbbreviatedIRI>
         <Literal xml:lang="en">Other (collection or research resource status)</Literal>
     </AnnotationAssertion>
@@ -56911,11 +56706,6 @@ https://en.wikipedia.org/wiki/Medical_record</Literal>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
         <AbbreviatedIRI>obo:OBIB_0002219</AbbreviatedIRI>
         <Literal xml:lang="en">Other (common collaboration topics)</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
-        <AbbreviatedIRI>obo:OBIB_0002220</AbbreviatedIRI>
-        <Literal xml:lang="en">Other (research resource design)</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
@@ -57061,6 +56851,81 @@ https://en.wikipedia.org/wiki/Medical_record</Literal>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
         <AbbreviatedIRI>obo:OBIB_0002236</AbbreviatedIRI>
         <Literal xml:lang="en">number of samples</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="obo:IAO_0000115"/>
+        <AbbreviatedIRI>obo:OBIB_0002237</AbbreviatedIRI>
+        <Literal>An identifier in natural language that designates a research resource.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <AbbreviatedIRI>obo:OBIB_0002237</AbbreviatedIRI>
+        <Literal xml:lang="en">research resource name</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="obo:IAO_0000115"/>
+        <AbbreviatedIRI>obo:OBIB_0002238</AbbreviatedIRI>
+        <Literal>ID of the Collection.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="obo:IAO_0000117"/>
+        <AbbreviatedIRI>obo:OBIB_0002238</AbbreviatedIRI>
+        <Literal>forth</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="obo:IAO_0000119"/>
+        <AbbreviatedIRI>obo:OBIB_0002238</AbbreviatedIRI>
+        <Literal>Eklund et al. 2024, MIABIS v3</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <AbbreviatedIRI>obo:OBIB_0002238</AbbreviatedIRI>
+        <Literal xml:lang="en">collection ID</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="obo:IAO_0000115"/>
+        <AbbreviatedIRI>obo:OBIB_0002239</AbbreviatedIRI>
+        <Literal>An organism that is the source of a specimen.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="obo:IAO_0000117"/>
+        <AbbreviatedIRI>obo:OBIB_0002239</AbbreviatedIRI>
+        <Literal>forth</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <AbbreviatedIRI>obo:OBIB_0002239</AbbreviatedIRI>
+        <Literal>Generalises specimen donor to any organism, so that nonhuman sample donors can be represented. Specimen donor is inferred to be a subclass of sample donor.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <AbbreviatedIRI>obo:OBIB_0002239</AbbreviatedIRI>
+        <Literal xml:lang="en">sample donor</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="obo:IAO_0000115"/>
+        <AbbreviatedIRI>obo:OBIB_0002240</AbbreviatedIRI>
+        <Literal>A relation between a collection and a network in which the collection participates.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <AbbreviatedIRI>obo:OBIB_0002240</AbbreviatedIRI>
+        <Literal xml:lang="en">included in</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="obo:IAO_0000115"/>
+        <AbbreviatedIRI>obo:OBIB_0002241</AbbreviatedIRI>
+        <Literal>An identifier in natural language that designates a collection.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="obo:IAO_0000117"/>
+        <AbbreviatedIRI>obo:OBIB_0002241</AbbreviatedIRI>
+        <Literal>forth</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <AbbreviatedIRI>obo:OBIB_0002241</AbbreviatedIRI>
+        <Literal xml:lang="en">collection name</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="obo:IAO_0000111"/>

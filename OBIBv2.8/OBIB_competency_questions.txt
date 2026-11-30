@@ -1,0 +1,24 @@
+CQ1. From what kind of organism (human, which animal species) or environment do the samples of Collection X come?
+CQ2. What is the network type of a given Network, and which Biobanks or Collections are members of?
+CQ3. What types of datasets does Collection X contain? / What datasets describe donor Y?
+CQ4. What Use & Access conditions govern a given Collection? What condition applies to a given specimen?
+CQ5. Which collections store samples at −80 °C?
+CQ6. What is the biological sex of a given Specimen Donor?
+CQ7. At which Event was a given specimen collected, and when did that Event occur?
+CQ8. Which specimens has a given Specimen Donor donated?
+CQ9. What infrastructural, organisational, or bioprocessing/analytical capabilities does a given Biobank offer?
+CQ10. What is the current status (e.g., Active, Ended) of a given Collection, Research Resource, or Network?
+CQ11. What is the total number of donors and number of samples recorded for a given Collection or Research Resource?
+CQ12. What quality management standard (e.g., ISO 20387, ISO 9001) does a given Biobank conform to?
+CQ13. Which diseases are of main interest in a given Collection? What is the diagnosis of a given specimen?
+CQ14. What is the age range (age low, age high and unit) of the donors in a given Collection?
+CQ15. What is the collection design of a given Collection?
+CQ16. Who is the legal entity responsible for biobank X?
+CQ17. Who is the contact person for biobank X, and what are their email and phone details?
+CQ18. Which biobanks offer a DNA extraction?
+CQ19. Which biobanks hold non-human samples?
+CQ20. What are the ID, acronym, URL and description of biobank X?
+CQ21. Which collections contain serum samples?
+CQ22. Which biobanks in Europe hold FFPE tumour samples from patients with colorectal cancer aged 50–70, with consent for genetic research?
+CQ23. Which collections in network X hold serum and imaging data for the same donors?
+CQ24. Which biobanks would a researcher contact to find rare disease samples stored at −80 °C, and through whom?

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<catalog prefer="public" xmlns="urn:oasis:names:tc:entity:xmlns:xml:catalog">
+    <uri id="OBIB" name="http://purl.obolibrary.org/obo/obib.owl" uri="obib_2.9.owl"/>
+    <uri id="OBIB version" name="http://purl.obolibrary.org/obo/obib/2026/obib.owl" uri="obib_2.9.owl"/>
+</catalog>

@@ -19,11 +19,8 @@ Version 2.9 implements the requirements of MIABIS Core 3.0 and its individual le
 |---|---|
 | `obib_2.9.owl` | The ontology, without example individuals |
 | `obib-examples.owl` | Example individuals for the competency questions. Imports the ontology |
-| `catalog-v001.xml` | Lets Protégé load `obib_2.9.owl` from this folder when `obib-examples.owl` is opened |
 | `CompetencyQuestions_Review_CE.md` | The 24 competency questions in their reviewed wording |
 | `OBIB_competency_questions_verification_2.9_reviewed.docx` | Report with each question, its query and its verification |
-
-To run the queries, keep the two OWL files and the catalog in the same folder and open `obib-examples.owl` in Protégé.
 
 ## Repository
 This repository exists to provide clear traceability and tracked changes for the ontology's development. Commits should include descriptive messages, and this changelog will be updated to reflect the differences between versions as work progresses.

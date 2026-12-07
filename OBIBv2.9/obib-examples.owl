@@ -18,7 +18,6 @@
     <rdf:type rdf:resource="http://purl.obolibrary.org/obo/OBIB_0000728"/>
     <rdfs:label xml:lang="en">COL8_donor_1</rdfs:label>
     <obo:OBIB_0002025 rdf:resource="http://purl.obolibrary.org/obo/obib/examples#COL8_donor_1_sex"/>
-    <obo:RO_0000091 rdf:resource="http://purl.obolibrary.org/obo/obib/examples#COL8_donor_1_disease"/>
   </rdf:Description>
   <rdf:Description rdf:about="http://purl.obolibrary.org/obo/obib/examples#COL5_storage_temperature">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
@@ -41,13 +40,6 @@
     <rdf:type rdf:resource="http://purl.obolibrary.org/obo/OBIB_0000728"/>
     <rdfs:label xml:lang="en">COL7_donor_2</rdfs:label>
     <obo:OBIB_0002025 rdf:resource="http://purl.obolibrary.org/obo/obib/examples#COL7_donor_2_sex"/>
-    <obo:RO_0000091 rdf:resource="http://purl.obolibrary.org/obo/obib/examples#COL7_donor_2_disease"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://purl.obolibrary.org/obo/obib/examples#COL2_donor_1_disease">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdf:type rdf:resource="http://purl.obolibrary.org/obo/OGMS_0000031"/>
-    <rdfs:label xml:lang="en">COL2_donor_1_disease</rdfs:label>
-    <obo:OBI_0002135>E11</obo:OBI_0002135>
   </rdf:Description>
   <rdf:Description rdf:about="http://purl.obolibrary.org/obo/obib/examples#BB2_contact_person_email">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
@@ -72,6 +64,7 @@
     <obo:RO_0000053 rdf:resource="http://purl.obolibrary.org/obo/obib/examples#BB3_legal_person_role"/>
     <obo:OBIB_0002029 rdf:resource="http://purl.obolibrary.org/obo/obib/examples#BB3_url"/>
     <obo:OBIB_0002066 rdf:resource="http://purl.obolibrary.org/obo/obib/examples#BB3_country_code"/>
+    <obo:OBIB_0000733 rdf:resource="http://purl.obolibrary.org/obo/obib/examples#COL10"/>
   </rdf:Description>
   <rdf:Description rdf:about="http://purl.obolibrary.org/obo/obib/examples#BB1">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
@@ -111,12 +104,6 @@
     <rdf:type rdf:resource="http://purl.obolibrary.org/obo/OBIB_0000648"/>
     <rdfs:label xml:lang="en">COL6_description</rdfs:label>
     <obo:OBIB_0002063 rdf:resource="http://purl.obolibrary.org/obo/obib/examples#COL6"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://purl.obolibrary.org/obo/obib/examples#COL7_donor_2_disease">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdf:type rdf:resource="http://purl.obolibrary.org/obo/OGMS_0000031"/>
-    <rdfs:label xml:lang="en">COL7_donor_2_disease</rdfs:label>
-    <obo:OBI_0002135>G35</obo:OBI_0002135>
   </rdf:Description>
   <rdf:Description rdf:about="http://purl.obolibrary.org/obo/obib/examples#BB1_omics_data_access_capability">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
@@ -169,6 +156,7 @@
     <obo:IAO_0000136 rdf:resource="http://purl.obolibrary.org/obo/obib/examples#COL1_specimens"/>
     <obo:OBIB_0002071 rdf:resource="http://purl.obolibrary.org/obo/OBIB_0002129"/>
     <obo:OBIB_0002240 rdf:resource="http://purl.obolibrary.org/obo/obib/examples#NET1"/>
+    <obo:IAO_0000136 rdf:resource="http://purl.obolibrary.org/obo/obib/examples#COL1_donors"/>
   </rdf:Description>
   <rdf:Description rdf:about="http://purl.obolibrary.org/obo/obib/examples#COL3_dataset">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
@@ -195,6 +183,7 @@
     <obo:IAO_0000136 rdf:resource="http://purl.obolibrary.org/obo/obib/examples#COL7_specimens"/>
     <obo:IAO_0000136 rdf:resource="http://purl.obolibrary.org/obo/obib/examples#COL7_dataset"/>
     <obo:OBIB_0002240 rdf:resource="http://purl.obolibrary.org/obo/obib/examples#NET1"/>
+    <obo:IAO_0000136 rdf:resource="http://purl.obolibrary.org/obo/obib/examples#COL7_donors"/>
   </rdf:Description>
   <rdf:Description rdf:about="http://purl.obolibrary.org/obo/obib/examples#COL7_identifier">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
@@ -340,6 +329,7 @@
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
     <rdf:type rdf:resource="http://purl.obolibrary.org/obo/OBIB_0002145"/>
     <rdfs:label xml:lang="en">NET2</rdfs:label>
+    <obo:RO_0002350 rdf:resource="http://purl.obolibrary.org/obo/obib/examples#NET1"/>
   </rdf:Description>
   <rdf:Description rdf:about="http://purl.obolibrary.org/obo/obib/examples#COL7_specimens">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
@@ -392,6 +382,7 @@
     <rdfs:label xml:lang="en">COL8</rdfs:label>
     <obo:OBIB_0002019 rdf:resource="http://purl.obolibrary.org/obo/obib/examples#COL8_identifier"/>
     <obo:IAO_0000136 rdf:resource="http://purl.obolibrary.org/obo/obib/examples#COL8_specimens"/>
+    <obo:IAO_0000136 rdf:resource="http://purl.obolibrary.org/obo/obib/examples#COL8_donors"/>
   </rdf:Description>
   <rdf:Description rdf:about="http://purl.obolibrary.org/obo/obib/examples#BB1_description">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
@@ -455,6 +446,9 @@
     <rdfs:label xml:lang="en">RR1</rdfs:label>
     <obo:IAO_0000136 rdf:resource="http://purl.obolibrary.org/obo/obib/examples#COL3_specimens"/>
     <obo:OBIB_0002071 rdf:resource="http://purl.obolibrary.org/obo/OBIB_0002129"/>
+    <obo:IAO_0000136 rdf:resource="http://purl.obolibrary.org/obo/obib/examples#COL3_donors"/>
+    <obo:IAO_0000136 rdf:resource="http://purl.obolibrary.org/obo/obib/examples#COL1_specimens"/>
+    <obo:IAO_0000136 rdf:resource="http://purl.obolibrary.org/obo/obib/examples#COL1_donors"/>
   </rdf:Description>
   <rdf:Description rdf:about="http://purl.obolibrary.org/obo/obib/examples#COL4_age_high">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
@@ -514,6 +508,7 @@
     <rdf:type rdf:resource="http://purl.obolibrary.org/obo/OBI_1200000"/>
     <rdfs:label xml:lang="en">COL8_specimen_2</rdfs:label>
     <obo:OBIB_0002033 rdf:resource="http://purl.obolibrary.org/obo/obib/examples#COL8_specimen_2_diagnosis"/>
+    <obo:RO_0001000 rdf:resource="http://purl.obolibrary.org/obo/obib/examples#COL8_specimen_2_tissue"/>
   </rdf:Description>
   <rdf:Description rdf:about="http://purl.obolibrary.org/obo/obib/examples#BB1_legal_entity">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
@@ -591,6 +586,7 @@
     <obo:IAO_0000136 rdf:resource="http://purl.obolibrary.org/obo/obib/examples#COL3_specimens"/>
     <obo:IAO_0000136 rdf:resource="http://purl.obolibrary.org/obo/obib/examples#COL3_dataset"/>
     <obo:OBIB_0002240 rdf:resource="http://purl.obolibrary.org/obo/obib/examples#NET2"/>
+    <obo:IAO_0000136 rdf:resource="http://purl.obolibrary.org/obo/obib/examples#COL3_donors"/>
   </rdf:Description>
   <rdf:Description rdf:about="http://purl.obolibrary.org/obo/obib/examples#BB2_identifier">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
@@ -604,7 +600,6 @@
     <rdf:type rdf:resource="http://purl.obolibrary.org/obo/OBIB_0000728"/>
     <rdfs:label xml:lang="en">COL3_donor_1</rdfs:label>
     <obo:OBIB_0002025 rdf:resource="http://purl.obolibrary.org/obo/obib/examples#COL3_donor_1_sex"/>
-    <obo:RO_0000091 rdf:resource="http://purl.obolibrary.org/obo/obib/examples#COL3_donor_1_disease"/>
   </rdf:Description>
   <rdf:Description rdf:about="http://purl.obolibrary.org/obo/obib/examples#COL9_description">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
@@ -650,12 +645,6 @@
     <obo:OBI_0000293 rdf:resource="http://purl.obolibrary.org/obo/obib/examples#COL5_donor_1"/>
     <obo:OBI_0000299 rdf:resource="http://purl.obolibrary.org/obo/obib/examples#COL5_specimen_1"/>
   </rdf:Description>
-  <rdf:Description rdf:about="http://purl.obolibrary.org/obo/obib/examples#COL2_donor_2_disease">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdf:type rdf:resource="http://purl.obolibrary.org/obo/OGMS_0000031"/>
-    <rdfs:label xml:lang="en">COL2_donor_2_disease</rdfs:label>
-    <obo:OBI_0002135>E11.9</obo:OBI_0002135>
-  </rdf:Description>
   <rdf:Description rdf:about="http://purl.obolibrary.org/obo/obib/examples#COL5_contact">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
     <rdf:type rdf:resource="http://purl.obolibrary.org/obo/NCIT_C60776"/>
@@ -667,12 +656,6 @@
     <rdf:type rdf:resource="http://purl.obolibrary.org/obo/OBI_0100051"/>
     <rdfs:label xml:lang="en">COL6_specimen_1</rdfs:label>
     <obo:RO_0001000 rdf:resource="http://purl.obolibrary.org/obo/obib/examples#COL6_soil"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://purl.obolibrary.org/obo/obib/examples#COL4_donor_1_disease">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdf:type rdf:resource="http://purl.obolibrary.org/obo/OGMS_0000031"/>
-    <rdfs:label xml:lang="en">COL4_donor_1_disease</rdfs:label>
-    <obo:OBI_0002135>ORPHA:558</obo:OBI_0002135>
   </rdf:Description>
   <rdf:Description rdf:about="http://purl.obolibrary.org/obo/obib/examples#COL9_age_high">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
@@ -692,12 +675,6 @@
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
     <rdf:type rdf:resource="http://purl.obolibrary.org/obo/OBIB_0002244"/>
     <rdfs:label xml:lang="en">COL1_specimen_1_specific_research_use_condition</rdfs:label>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://purl.obolibrary.org/obo/obib/examples#COL8_donor_1_disease">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdf:type rdf:resource="http://purl.obolibrary.org/obo/OGMS_0000031"/>
-    <rdfs:label xml:lang="en">COL8_donor_1_disease</rdfs:label>
-    <obo:OBI_0002135>C18.7</obo:OBI_0002135>
   </rdf:Description>
   <rdf:Description rdf:about="http://purl.obolibrary.org/obo/obib/examples#COL3_description">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
@@ -737,13 +714,13 @@
     <obo:OBIB_0002019 rdf:resource="http://purl.obolibrary.org/obo/obib/examples#COL2_identifier"/>
     <obo:IAO_0000136 rdf:resource="http://purl.obolibrary.org/obo/obib/examples#COL2_dataset"/>
     <obo:OBIB_0002071 rdf:resource="http://purl.obolibrary.org/obo/OBIB_0002130"/>
+    <obo:IAO_0000136 rdf:resource="http://purl.obolibrary.org/obo/obib/examples#COL2_donors"/>
   </rdf:Description>
   <rdf:Description rdf:about="http://purl.obolibrary.org/obo/obib/examples#COL2_donor_2">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
     <rdf:type rdf:resource="http://purl.obolibrary.org/obo/OBIB_0000728"/>
     <rdfs:label xml:lang="en">COL2_donor_2</rdfs:label>
     <obo:OBIB_0002025 rdf:resource="http://purl.obolibrary.org/obo/obib/examples#COL2_donor_2_sex"/>
-    <obo:RO_0000091 rdf:resource="http://purl.obolibrary.org/obo/obib/examples#COL2_donor_2_disease"/>
   </rdf:Description>
   <rdf:Description rdf:about="http://purl.obolibrary.org/obo/obib/examples#COL4">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
@@ -751,6 +728,7 @@
     <rdfs:label xml:lang="en">COL4</rdfs:label>
     <obo:OBIB_0002019 rdf:resource="http://purl.obolibrary.org/obo/obib/examples#COL4_identifier"/>
     <obo:IAO_0000136 rdf:resource="http://purl.obolibrary.org/obo/obib/examples#COL4_specimens"/>
+    <obo:IAO_0000136 rdf:resource="http://purl.obolibrary.org/obo/obib/examples#COL4_donors"/>
   </rdf:Description>
   <rdf:Description rdf:about="http://purl.obolibrary.org/obo/obib/examples#COL7_dataset">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
@@ -763,12 +741,6 @@
     <rdf:type rdf:resource="http://purl.obolibrary.org/obo/OBIB_0000633"/>
     <rdfs:label xml:lang="en">BB2_url</rdfs:label>
     <obo:OBI_0002135>https://bb2.example.org</obo:OBI_0002135>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://purl.obolibrary.org/obo/obib/examples#COL1_donor_2_disease">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdf:type rdf:resource="http://purl.obolibrary.org/obo/OGMS_0000031"/>
-    <rdfs:label xml:lang="en">COL1_donor_2_disease</rdfs:label>
-    <obo:OBI_0002135>C18.2</obo:OBI_0002135>
   </rdf:Description>
   <rdf:Description rdf:about="http://purl.obolibrary.org/obo/obib/examples#COL1_collaboration_condition">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
@@ -806,8 +778,6 @@
     <rdf:type rdf:resource="http://purl.obolibrary.org/obo/OBIB_0000728"/>
     <rdfs:label xml:lang="en">COL1_donor_2</rdfs:label>
     <obo:OBIB_0002025 rdf:resource="http://purl.obolibrary.org/obo/obib/examples#COL1_donor_2_sex"/>
-    <obo:RO_0000091 rdf:resource="http://purl.obolibrary.org/obo/obib/examples#COL1_donor_2_disease"/>
-    <obo:OBIB_0002184 rdf:resource="http://purl.obolibrary.org/obo/obib/examples#COL1_specimen_2"/>
   </rdf:Description>
   <rdf:Description rdf:about="http://purl.obolibrary.org/obo/obib/examples#COL7_donors">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
@@ -833,18 +803,6 @@
     <rdfs:label xml:lang="en">BB3_contact_person</rdfs:label>
     <obo:OBI_0000846 rdf:resource="http://purl.obolibrary.org/obo/obib/examples#BB3"/>
     <obo:RO_0000053 rdf:resource="http://purl.obolibrary.org/obo/obib/examples#BB3_contact_role"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://purl.obolibrary.org/obo/obib/examples#COL7_donor_1_disease">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdf:type rdf:resource="http://purl.obolibrary.org/obo/OGMS_0000031"/>
-    <rdfs:label xml:lang="en">COL7_donor_1_disease</rdfs:label>
-    <obo:OBI_0002135>G35</obo:OBI_0002135>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://purl.obolibrary.org/obo/obib/examples#COL9_donor_2_disease">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdf:type rdf:resource="http://purl.obolibrary.org/obo/OGMS_0000031"/>
-    <rdfs:label xml:lang="en">COL9_donor_2_disease</rdfs:label>
-    <obo:OBI_0002135>C20</obo:OBI_0002135>
   </rdf:Description>
   <rdf:Description rdf:about="http://purl.obolibrary.org/obo/obib/examples#COL1_storage_temperature">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
@@ -873,12 +831,6 @@
     <obo:IAO_0000136 rdf:resource="http://purl.obolibrary.org/obo/obib/examples#COL8_donors"/>
     <obo:IAO_0000004 rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">50</obo:IAO_0000004>
     <obo:OBIB_0002039 rdf:resource="http://purl.obolibrary.org/obo/UO_0000036"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://purl.obolibrary.org/obo/obib/examples#COL8_donor_2_disease">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdf:type rdf:resource="http://purl.obolibrary.org/obo/OGMS_0000031"/>
-    <rdfs:label xml:lang="en">COL8_donor_2_disease</rdfs:label>
-    <obo:OBI_0002135>C20</obo:OBI_0002135>
   </rdf:Description>
   <rdf:Description rdf:about="http://purl.obolibrary.org/obo/obib/examples#COL1_collection_process_1">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
@@ -911,15 +863,12 @@
     <rdf:type rdf:resource="http://purl.obolibrary.org/obo/OBIB_0000728"/>
     <rdfs:label xml:lang="en">COL1_donor_1</rdfs:label>
     <obo:OBIB_0002025 rdf:resource="http://purl.obolibrary.org/obo/obib/examples#COL1_donor_1_sex"/>
-    <obo:RO_0000091 rdf:resource="http://purl.obolibrary.org/obo/obib/examples#COL1_donor_1_disease"/>
-    <obo:OBIB_0002184 rdf:resource="http://purl.obolibrary.org/obo/obib/examples#COL1_specimen_1"/>
   </rdf:Description>
   <rdf:Description rdf:about="http://purl.obolibrary.org/obo/obib/examples#COL8_donor_2">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
     <rdf:type rdf:resource="http://purl.obolibrary.org/obo/OBIB_0000728"/>
     <rdfs:label xml:lang="en">COL8_donor_2</rdfs:label>
     <obo:OBIB_0002025 rdf:resource="http://purl.obolibrary.org/obo/obib/examples#COL8_donor_2_sex"/>
-    <obo:RO_0000091 rdf:resource="http://purl.obolibrary.org/obo/obib/examples#COL8_donor_2_disease"/>
   </rdf:Description>
   <rdf:Description rdf:about="http://purl.obolibrary.org/obo/obib/examples#COL8_donors">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
@@ -964,7 +913,6 @@
     <rdf:type rdf:resource="http://purl.obolibrary.org/obo/OBIB_0000728"/>
     <rdfs:label xml:lang="en">COL4_donor_1</rdfs:label>
     <obo:OBIB_0002025 rdf:resource="http://purl.obolibrary.org/obo/obib/examples#COL4_donor_1_sex"/>
-    <obo:RO_0000091 rdf:resource="http://purl.obolibrary.org/obo/obib/examples#COL4_donor_1_disease"/>
   </rdf:Description>
   <rdf:Description rdf:about="http://purl.obolibrary.org/obo/obib/examples#BB3_contact_person_email">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
@@ -973,18 +921,11 @@
     <obo:OBIB_0000734 rdf:resource="http://purl.obolibrary.org/obo/obib/examples#BB3_contact_person"/>
     <obo:OBI_0002135>contact@bb3.example.org</obo:OBI_0002135>
   </rdf:Description>
-  <rdf:Description rdf:about="http://purl.obolibrary.org/obo/obib/examples#COL2_donor_3_disease">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdf:type rdf:resource="http://purl.obolibrary.org/obo/OGMS_0000031"/>
-    <rdfs:label xml:lang="en">COL2_donor_3_disease</rdfs:label>
-    <obo:OBI_0002135>E11</obo:OBI_0002135>
-  </rdf:Description>
   <rdf:Description rdf:about="http://purl.obolibrary.org/obo/obib/examples#COL2_donor_1">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
     <rdf:type rdf:resource="http://purl.obolibrary.org/obo/OBIB_0000728"/>
     <rdfs:label xml:lang="en">COL2_donor_1</rdfs:label>
     <obo:OBIB_0002025 rdf:resource="http://purl.obolibrary.org/obo/obib/examples#COL2_donor_1_sex"/>
-    <obo:RO_0000091 rdf:resource="http://purl.obolibrary.org/obo/obib/examples#COL2_donor_1_disease"/>
   </rdf:Description>
   <rdf:Description rdf:about="http://purl.obolibrary.org/obo/obib/examples#BB3_contact_person_name">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
@@ -1029,12 +970,7 @@
     <rdf:type rdf:resource="http://purl.obolibrary.org/obo/OBI_1200000"/>
     <rdfs:label xml:lang="en">COL9_specimen_2</rdfs:label>
     <obo:OBIB_0002033 rdf:resource="http://purl.obolibrary.org/obo/obib/examples#COL9_specimen_2_diagnosis"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://purl.obolibrary.org/obo/obib/examples#COL3_donor_2_disease">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdf:type rdf:resource="http://purl.obolibrary.org/obo/OGMS_0000031"/>
-    <rdfs:label xml:lang="en">COL3_donor_2_disease</rdfs:label>
-    <obo:OBI_0002135>C50.4</obo:OBI_0002135>
+    <obo:RO_0001000 rdf:resource="http://purl.obolibrary.org/obo/obib/examples#COL9_specimen_2_tissue"/>
   </rdf:Description>
   <rdf:Description rdf:about="http://purl.obolibrary.org/obo/obib/examples#COL1_specimen_1">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
@@ -1108,7 +1044,6 @@
     <rdf:type rdf:resource="http://purl.obolibrary.org/obo/OBIB_0000728"/>
     <rdfs:label xml:lang="en">COL3_donor_2</rdfs:label>
     <obo:OBIB_0002025 rdf:resource="http://purl.obolibrary.org/obo/obib/examples#COL3_donor_2_sex"/>
-    <obo:RO_0000091 rdf:resource="http://purl.obolibrary.org/obo/obib/examples#COL3_donor_2_disease"/>
   </rdf:Description>
   <rdf:Description rdf:about="http://purl.obolibrary.org/obo/obib/examples#COL2_dataset">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
@@ -1172,7 +1107,6 @@
     <rdf:type rdf:resource="http://purl.obolibrary.org/obo/OBIB_0000728"/>
     <rdfs:label xml:lang="en">COL2_donor_3</rdfs:label>
     <obo:OBIB_0002025 rdf:resource="http://purl.obolibrary.org/obo/obib/examples#COL2_donor_3_sex"/>
-    <obo:RO_0000091 rdf:resource="http://purl.obolibrary.org/obo/obib/examples#COL2_donor_3_disease"/>
   </rdf:Description>
   <rdf:Description rdf:about="http://purl.obolibrary.org/obo/obib/examples#COL2_donor_1_sex">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
@@ -1240,7 +1174,6 @@
     <rdf:type rdf:resource="http://purl.obolibrary.org/obo/OBIB_0000728"/>
     <rdfs:label xml:lang="en">COL7_donor_1</rdfs:label>
     <obo:OBIB_0002025 rdf:resource="http://purl.obolibrary.org/obo/obib/examples#COL7_donor_1_sex"/>
-    <obo:RO_0000091 rdf:resource="http://purl.obolibrary.org/obo/obib/examples#COL7_donor_1_disease"/>
   </rdf:Description>
   <rdf:Description rdf:about="http://purl.obolibrary.org/obo/obib/examples#COL6">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
@@ -1259,7 +1192,6 @@
     <rdf:type rdf:resource="http://purl.obolibrary.org/obo/OBIB_0000728"/>
     <rdfs:label xml:lang="en">COL9_donor_2</rdfs:label>
     <obo:OBIB_0002025 rdf:resource="http://purl.obolibrary.org/obo/obib/examples#COL9_donor_2_sex"/>
-    <obo:RO_0000091 rdf:resource="http://purl.obolibrary.org/obo/obib/examples#COL9_donor_2_disease"/>
   </rdf:Description>
   <rdf:Description rdf:about="http://purl.obolibrary.org/obo/obib/examples#NET1">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
@@ -1272,7 +1204,6 @@
     <rdf:type rdf:resource="http://purl.obolibrary.org/obo/OBIB_0000728"/>
     <rdfs:label xml:lang="en">COL9_donor_1</rdfs:label>
     <obo:OBIB_0002025 rdf:resource="http://purl.obolibrary.org/obo/obib/examples#COL9_donor_1_sex"/>
-    <obo:RO_0000091 rdf:resource="http://purl.obolibrary.org/obo/obib/examples#COL9_donor_1_disease"/>
   </rdf:Description>
   <rdf:Description rdf:about="http://purl.obolibrary.org/obo/obib/examples#BB1_biobank">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
@@ -1312,23 +1243,11 @@
     <rdf:type rdf:resource="http://purl.obolibrary.org/obo/PATO_0000384"/>
     <rdfs:label xml:lang="en">COL1_donor_2_sex</rdfs:label>
   </rdf:Description>
-  <rdf:Description rdf:about="http://purl.obolibrary.org/obo/obib/examples#COL3_donor_1_disease">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdf:type rdf:resource="http://purl.obolibrary.org/obo/OGMS_0000031"/>
-    <rdfs:label xml:lang="en">COL3_donor_1_disease</rdfs:label>
-    <obo:OBI_0002135>C50.9</obo:OBI_0002135>
-  </rdf:Description>
   <rdf:Description rdf:about="http://purl.obolibrary.org/obo/obib/examples#COL1_genetic_data_use_condition">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
     <rdf:type rdf:resource="http://purl.obolibrary.org/obo/OBIB_0002245"/>
     <rdfs:label xml:lang="en">COL1_genetic_data_use_condition</rdfs:label>
     <obo:OBIB_0002070 rdf:resource="http://purl.obolibrary.org/obo/obib/examples#COL1"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://purl.obolibrary.org/obo/obib/examples#COL4_donor_2_disease">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdf:type rdf:resource="http://purl.obolibrary.org/obo/OGMS_0000031"/>
-    <rdfs:label xml:lang="en">COL4_donor_2_disease</rdfs:label>
-    <obo:OBI_0002135>ORPHA:558</obo:OBI_0002135>
   </rdf:Description>
   <rdf:Description rdf:about="http://purl.obolibrary.org/obo/obib/examples#COL2_donor_3_sex">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
@@ -1348,6 +1267,7 @@
     <rdfs:label xml:lang="en">COL5</rdfs:label>
     <obo:OBIB_0002019 rdf:resource="http://purl.obolibrary.org/obo/obib/examples#COL5_identifier"/>
     <obo:IAO_0000136 rdf:resource="http://purl.obolibrary.org/obo/obib/examples#COL5_specimens"/>
+    <obo:IAO_0000136 rdf:resource="http://purl.obolibrary.org/obo/obib/examples#COL5_donors"/>
   </rdf:Description>
   <rdf:Description rdf:about="http://purl.obolibrary.org/obo/obib/examples#BB1_url">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
@@ -1401,6 +1321,7 @@
     <rdf:type rdf:resource="http://purl.obolibrary.org/obo/OBI_1200000"/>
     <rdfs:label xml:lang="en">COL9_specimen_1</rdfs:label>
     <obo:OBIB_0002033 rdf:resource="http://purl.obolibrary.org/obo/obib/examples#COL9_specimen_1_diagnosis"/>
+    <obo:RO_0001000 rdf:resource="http://purl.obolibrary.org/obo/obib/examples#COL9_specimen_1_tissue"/>
   </rdf:Description>
   <rdf:Description rdf:about="http://purl.obolibrary.org/obo/obib/examples#COL4_specimen_2">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
@@ -1470,6 +1391,7 @@
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
     <rdf:type rdf:resource="http://purl.obolibrary.org/obo/OBI_1200000"/>
     <rdfs:label xml:lang="en">COL3_specimen_2</rdfs:label>
+    <obo:RO_0001000 rdf:resource="http://purl.obolibrary.org/obo/obib/examples#COL3_specimen_2_tissue"/>
   </rdf:Description>
   <rdf:Description rdf:about="http://purl.obolibrary.org/obo/obib/examples#COL4_collection_process_1">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
@@ -1477,12 +1399,6 @@
     <rdfs:label xml:lang="en">COL4_collection_process_1</rdfs:label>
     <obo:OBI_0000293 rdf:resource="http://purl.obolibrary.org/obo/obib/examples#COL4_donor_1"/>
     <obo:OBI_0000299 rdf:resource="http://purl.obolibrary.org/obo/obib/examples#COL4_specimen_1"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://purl.obolibrary.org/obo/obib/examples#COL9_donor_1_disease">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdf:type rdf:resource="http://purl.obolibrary.org/obo/OGMS_0000031"/>
-    <rdfs:label xml:lang="en">COL9_donor_1_disease</rdfs:label>
-    <obo:OBI_0002135>C18.7</obo:OBI_0002135>
   </rdf:Description>
   <rdf:Description rdf:about="http://purl.obolibrary.org/obo/obib/examples#COL5_donor_1">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
@@ -1504,6 +1420,7 @@
     <rdfs:label xml:lang="en">COL9</rdfs:label>
     <obo:OBIB_0002019 rdf:resource="http://purl.obolibrary.org/obo/obib/examples#COL9_identifier"/>
     <obo:IAO_0000136 rdf:resource="http://purl.obolibrary.org/obo/obib/examples#COL9_specimens"/>
+    <obo:IAO_0000136 rdf:resource="http://purl.obolibrary.org/obo/obib/examples#COL9_donors"/>
   </rdf:Description>
   <rdf:Description rdf:about="http://purl.obolibrary.org/obo/obib/examples#BB2_contact_person_phone">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
@@ -1532,7 +1449,6 @@
     <rdf:type rdf:resource="http://purl.obolibrary.org/obo/OBIB_0000728"/>
     <rdfs:label xml:lang="en">COL4_donor_2</rdfs:label>
     <obo:OBIB_0002025 rdf:resource="http://purl.obolibrary.org/obo/obib/examples#COL4_donor_2_sex"/>
-    <obo:RO_0000091 rdf:resource="http://purl.obolibrary.org/obo/obib/examples#COL4_donor_2_disease"/>
   </rdf:Description>
   <rdf:Description rdf:about="http://purl.obolibrary.org/obo/obib/examples#COL1_specimen_2_event">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
@@ -1543,18 +1459,14 @@
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
     <rdf:type rdf:resource="http://purl.obolibrary.org/obo/OBI_1200000"/>
     <rdfs:label xml:lang="en">COL3_specimen_1</rdfs:label>
+    <obo:RO_0001000 rdf:resource="http://purl.obolibrary.org/obo/obib/examples#COL3_specimen_1_tissue"/>
   </rdf:Description>
   <rdf:Description rdf:about="http://purl.obolibrary.org/obo/obib/examples#COL8_specimen_1">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
     <rdf:type rdf:resource="http://purl.obolibrary.org/obo/OBI_1200000"/>
     <rdfs:label xml:lang="en">COL8_specimen_1</rdfs:label>
     <obo:OBIB_0002033 rdf:resource="http://purl.obolibrary.org/obo/obib/examples#COL8_specimen_1_diagnosis"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://purl.obolibrary.org/obo/obib/examples#COL1_donor_1_disease">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdf:type rdf:resource="http://purl.obolibrary.org/obo/OGMS_0000031"/>
-    <rdfs:label xml:lang="en">COL1_donor_1_disease</rdfs:label>
-    <obo:OBI_0002135>C18.7</obo:OBI_0002135>
+    <obo:RO_0001000 rdf:resource="http://purl.obolibrary.org/obo/obib/examples#COL8_specimen_1_tissue"/>
   </rdf:Description>
   <rdf:Description rdf:about="http://purl.obolibrary.org/obo/obib/examples#COL1_number_of_donors">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
@@ -1617,5 +1529,235 @@
     <rdf:type rdf:resource="http://purl.obolibrary.org/obo/OBIB_0000694"/>
     <rdfs:label xml:lang="en">COL3_design</rdfs:label>
     <obo:IAO_0000136 rdf:resource="http://purl.obolibrary.org/obo/obib/examples#COL3"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.obolibrary.org/obo/obib/examples#COL2_donor_1_diagnosis">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://purl.obolibrary.org/obo/OGMS_0000073"/>
+    <rdfs:label xml:lang="en">COL2_donor_1_diagnosis</rdfs:label>
+    <obo:IAO_0000136 rdf:resource="http://purl.obolibrary.org/obo/obib/examples#COL2_donor_1"/>
+    <obo:OBI_0002135>E11</obo:OBI_0002135>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.obolibrary.org/obo/obib/examples#COL7_donor_2_diagnosis">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://purl.obolibrary.org/obo/OGMS_0000073"/>
+    <rdfs:label xml:lang="en">COL7_donor_2_diagnosis</rdfs:label>
+    <obo:IAO_0000136 rdf:resource="http://purl.obolibrary.org/obo/obib/examples#COL7_donor_2"/>
+    <obo:OBI_0002135>G35</obo:OBI_0002135>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.obolibrary.org/obo/obib/examples#COL2_donor_2_diagnosis">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://purl.obolibrary.org/obo/OGMS_0000073"/>
+    <rdfs:label xml:lang="en">COL2_donor_2_diagnosis</rdfs:label>
+    <obo:IAO_0000136 rdf:resource="http://purl.obolibrary.org/obo/obib/examples#COL2_donor_2"/>
+    <obo:OBI_0002135>E11.9</obo:OBI_0002135>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.obolibrary.org/obo/obib/examples#COL4_donor_1_diagnosis">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://purl.obolibrary.org/obo/OGMS_0000073"/>
+    <rdfs:label xml:lang="en">COL4_donor_1_diagnosis</rdfs:label>
+    <obo:IAO_0000136 rdf:resource="http://purl.obolibrary.org/obo/obib/examples#COL4_donor_1"/>
+    <obo:OBI_0002135>ORPHA:558</obo:OBI_0002135>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.obolibrary.org/obo/obib/examples#COL8_donor_1_diagnosis">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://purl.obolibrary.org/obo/OGMS_0000073"/>
+    <rdfs:label xml:lang="en">COL8_donor_1_diagnosis</rdfs:label>
+    <obo:IAO_0000136 rdf:resource="http://purl.obolibrary.org/obo/obib/examples#COL8_donor_1"/>
+    <obo:OBI_0002135>C18.7</obo:OBI_0002135>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.obolibrary.org/obo/obib/examples#COL1_donor_2_diagnosis">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://purl.obolibrary.org/obo/OGMS_0000073"/>
+    <rdfs:label xml:lang="en">COL1_donor_2_diagnosis</rdfs:label>
+    <obo:IAO_0000136 rdf:resource="http://purl.obolibrary.org/obo/obib/examples#COL1_donor_2"/>
+    <obo:OBI_0002135>C18.2</obo:OBI_0002135>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.obolibrary.org/obo/obib/examples#COL7_donor_1_diagnosis">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://purl.obolibrary.org/obo/OGMS_0000073"/>
+    <rdfs:label xml:lang="en">COL7_donor_1_diagnosis</rdfs:label>
+    <obo:IAO_0000136 rdf:resource="http://purl.obolibrary.org/obo/obib/examples#COL7_donor_1"/>
+    <obo:OBI_0002135>G35</obo:OBI_0002135>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.obolibrary.org/obo/obib/examples#COL9_donor_2_diagnosis">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://purl.obolibrary.org/obo/OGMS_0000073"/>
+    <rdfs:label xml:lang="en">COL9_donor_2_diagnosis</rdfs:label>
+    <obo:IAO_0000136 rdf:resource="http://purl.obolibrary.org/obo/obib/examples#COL9_donor_2"/>
+    <obo:OBI_0002135>C20</obo:OBI_0002135>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.obolibrary.org/obo/obib/examples#COL8_donor_2_diagnosis">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://purl.obolibrary.org/obo/OGMS_0000073"/>
+    <rdfs:label xml:lang="en">COL8_donor_2_diagnosis</rdfs:label>
+    <obo:IAO_0000136 rdf:resource="http://purl.obolibrary.org/obo/obib/examples#COL8_donor_2"/>
+    <obo:OBI_0002135>C20</obo:OBI_0002135>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.obolibrary.org/obo/obib/examples#COL2_donor_3_diagnosis">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://purl.obolibrary.org/obo/OGMS_0000073"/>
+    <rdfs:label xml:lang="en">COL2_donor_3_diagnosis</rdfs:label>
+    <obo:IAO_0000136 rdf:resource="http://purl.obolibrary.org/obo/obib/examples#COL2_donor_3"/>
+    <obo:OBI_0002135>E11</obo:OBI_0002135>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.obolibrary.org/obo/obib/examples#COL3_donor_2_diagnosis">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://purl.obolibrary.org/obo/OGMS_0000073"/>
+    <rdfs:label xml:lang="en">COL3_donor_2_diagnosis</rdfs:label>
+    <obo:IAO_0000136 rdf:resource="http://purl.obolibrary.org/obo/obib/examples#COL3_donor_2"/>
+    <obo:OBI_0002135>C50.4</obo:OBI_0002135>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.obolibrary.org/obo/obib/examples#COL3_donor_1_diagnosis">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://purl.obolibrary.org/obo/OGMS_0000073"/>
+    <rdfs:label xml:lang="en">COL3_donor_1_diagnosis</rdfs:label>
+    <obo:IAO_0000136 rdf:resource="http://purl.obolibrary.org/obo/obib/examples#COL3_donor_1"/>
+    <obo:OBI_0002135>C50.9</obo:OBI_0002135>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.obolibrary.org/obo/obib/examples#COL4_donor_2_diagnosis">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://purl.obolibrary.org/obo/OGMS_0000073"/>
+    <rdfs:label xml:lang="en">COL4_donor_2_diagnosis</rdfs:label>
+    <obo:IAO_0000136 rdf:resource="http://purl.obolibrary.org/obo/obib/examples#COL4_donor_2"/>
+    <obo:OBI_0002135>ORPHA:558</obo:OBI_0002135>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.obolibrary.org/obo/obib/examples#COL9_donor_1_diagnosis">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://purl.obolibrary.org/obo/OGMS_0000073"/>
+    <rdfs:label xml:lang="en">COL9_donor_1_diagnosis</rdfs:label>
+    <obo:IAO_0000136 rdf:resource="http://purl.obolibrary.org/obo/obib/examples#COL9_donor_1"/>
+    <obo:OBI_0002135>C18.7</obo:OBI_0002135>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.obolibrary.org/obo/obib/examples#COL1_donor_1_diagnosis">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://purl.obolibrary.org/obo/OGMS_0000073"/>
+    <rdfs:label xml:lang="en">COL1_donor_1_diagnosis</rdfs:label>
+    <obo:IAO_0000136 rdf:resource="http://purl.obolibrary.org/obo/obib/examples#COL1_donor_1"/>
+    <obo:OBI_0002135>C18.7</obo:OBI_0002135>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.obolibrary.org/obo/obib/examples#COL3_specimen_1_tissue">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://purl.obolibrary.org/obo/UBERON_0000479"/>
+    <rdfs:label xml:lang="en">COL3_specimen_1_tissue</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.obolibrary.org/obo/obib/examples#COL3_specimen_2_tissue">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://purl.obolibrary.org/obo/UBERON_0000479"/>
+    <rdfs:label xml:lang="en">COL3_specimen_2_tissue</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.obolibrary.org/obo/obib/examples#COL8_specimen_1_tissue">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://purl.obolibrary.org/obo/UBERON_0000479"/>
+    <rdfs:label xml:lang="en">COL8_specimen_1_tissue</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.obolibrary.org/obo/obib/examples#COL8_specimen_2_tissue">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://purl.obolibrary.org/obo/UBERON_0000479"/>
+    <rdfs:label xml:lang="en">COL8_specimen_2_tissue</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.obolibrary.org/obo/obib/examples#COL9_specimen_1_tissue">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://purl.obolibrary.org/obo/UBERON_0000479"/>
+    <rdfs:label xml:lang="en">COL9_specimen_1_tissue</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.obolibrary.org/obo/obib/examples#COL9_specimen_2_tissue">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://purl.obolibrary.org/obo/UBERON_0000479"/>
+    <rdfs:label xml:lang="en">COL9_specimen_2_tissue</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.obolibrary.org/obo/obib/examples#COL10">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://purl.obolibrary.org/obo/OBIB_0002075"/>
+    <rdfs:label xml:lang="en">COL10</rdfs:label>
+    <obo:OBIB_0002019 rdf:resource="http://purl.obolibrary.org/obo/obib/examples#COL10_identifier"/>
+    <obo:IAO_0000136 rdf:resource="http://purl.obolibrary.org/obo/obib/examples#COL10_specimens"/>
+    <obo:IAO_0000136 rdf:resource="http://purl.obolibrary.org/obo/obib/examples#COL10_donors"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.obolibrary.org/obo/obib/examples#COL10_identifier">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://purl.obolibrary.org/obo/OBIB_0002238"/>
+    <rdfs:label xml:lang="en">COL10_identifier</rdfs:label>
+    <obo:OBI_0002135>XX_BB_COL10</obo:OBI_0002135>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.obolibrary.org/obo/obib/examples#COL10_name">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://purl.obolibrary.org/obo/OBIB_0002241"/>
+    <rdfs:label xml:lang="en">COL10_name</rdfs:label>
+    <obo:IAO_0020012 rdf:resource="http://purl.obolibrary.org/obo/obib/examples#COL10"/>
+    <obo:OBI_0002135>Example collection COL10</obo:OBI_0002135>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.obolibrary.org/obo/obib/examples#COL10_specimens">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://purl.obolibrary.org/obo/OBI_0002076"/>
+    <rdfs:label xml:lang="en">COL10_specimens</rdfs:label>
+    <obo:RO_0002351 rdf:resource="http://purl.obolibrary.org/obo/obib/examples#COL10_specimen_1"/>
+    <obo:RO_0002351 rdf:resource="http://purl.obolibrary.org/obo/obib/examples#COL10_specimen_2"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.obolibrary.org/obo/obib/examples#COL10_donors">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://purl.obolibrary.org/obo/PCO_0000000"/>
+    <rdfs:label xml:lang="en">COL10_donors</rdfs:label>
+    <obo:RO_0002351 rdf:resource="http://purl.obolibrary.org/obo/obib/examples#COL10_donor_1"/>
+    <obo:RO_0002351 rdf:resource="http://purl.obolibrary.org/obo/obib/examples#COL10_donor_2"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.obolibrary.org/obo/obib/examples#COL10_donor_1">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://purl.obolibrary.org/obo/OBIB_0000728"/>
+    <rdfs:label xml:lang="en">COL10_donor_1</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.obolibrary.org/obo/obib/examples#COL10_specimen_1">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://purl.obolibrary.org/obo/OBIB_0000664"/>
+    <rdfs:label xml:lang="en">COL10_specimen_1</rdfs:label>
+    <obo:RO_0001000 rdf:resource="http://purl.obolibrary.org/obo/obib/examples#COL10_specimen_1_tissue"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.obolibrary.org/obo/obib/examples#COL10_specimen_1_tissue">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://purl.obolibrary.org/obo/UBERON_0001013"/>
+    <rdfs:label xml:lang="en">COL10_specimen_1_tissue</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.obolibrary.org/obo/obib/examples#COL10_collection_process_1">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://purl.obolibrary.org/obo/OBI_0000659"/>
+    <rdfs:label xml:lang="en">COL10_collection_process_1</rdfs:label>
+    <obo:OBI_0000293 rdf:resource="http://purl.obolibrary.org/obo/obib/examples#COL10_donor_1"/>
+    <obo:OBI_0000299 rdf:resource="http://purl.obolibrary.org/obo/obib/examples#COL10_specimen_1"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.obolibrary.org/obo/obib/examples#COL10_donor_2">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://purl.obolibrary.org/obo/OBIB_0000728"/>
+    <rdfs:label xml:lang="en">COL10_donor_2</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.obolibrary.org/obo/obib/examples#COL10_specimen_2">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://purl.obolibrary.org/obo/OBIB_0000664"/>
+    <rdfs:label xml:lang="en">COL10_specimen_2</rdfs:label>
+    <obo:RO_0001000 rdf:resource="http://purl.obolibrary.org/obo/obib/examples#COL10_specimen_2_tissue"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.obolibrary.org/obo/obib/examples#COL10_specimen_2_tissue">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://purl.obolibrary.org/obo/UBERON_0001013"/>
+    <rdfs:label xml:lang="en">COL10_specimen_2_tissue</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.obolibrary.org/obo/obib/examples#COL10_collection_process_2">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://purl.obolibrary.org/obo/OBI_0000659"/>
+    <rdfs:label xml:lang="en">COL10_collection_process_2</rdfs:label>
+    <obo:OBI_0000293 rdf:resource="http://purl.obolibrary.org/obo/obib/examples#COL10_donor_2"/>
+    <obo:OBI_0000299 rdf:resource="http://purl.obolibrary.org/obo/obib/examples#COL10_specimen_2"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.obolibrary.org/obo/obib/examples#COL10_number_of_donors">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://purl.obolibrary.org/obo/OBIB_0002250"/>
+    <rdfs:label xml:lang="en">COL10_number_of_donors</rdfs:label>
+    <obo:IAO_0000136 rdf:resource="http://purl.obolibrary.org/obo/obib/examples#COL10_donors"/>
+    <obo:IAO_0000004 rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</obo:IAO_0000004>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.obolibrary.org/obo/obib/examples#COL10_number_of_samples">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://purl.obolibrary.org/obo/OBIB_0002236"/>
+    <rdfs:label xml:lang="en">COL10_number_of_samples</rdfs:label>
+    <obo:IAO_0000136 rdf:resource="http://purl.obolibrary.org/obo/obib/examples#COL10_specimens"/>
+    <obo:IAO_0000004 rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</obo:IAO_0000004>
   </rdf:Description>
 </rdf:RDF>

@@ -11,7 +11,7 @@ Version 2.9 implements the requirements of MIABIS Core 3.0 and its individual le
 | OMIABIS (2013) | MIABIS v1 | 249 | 64 | 34 | |
 | OBIB (2016) | MIABIS v2 | 516 | 83 | | 1172 |
 | OBIB (2023) | MIABIS v2 | 1804 | 93 | 226 | 17807 |
-| OBIB 2.9 (2026) | MIABIS v3 | 1941 | 113 | 259 | 18729 |
+| OBIB 2.9 (2026) | MIABIS v3 | 1941 | 114 | 267 | 18763 |
 
 ## Files
 
@@ -19,8 +19,8 @@ Version 2.9 implements the requirements of MIABIS Core 3.0 and its individual le
 |---|---|
 | `obib_2.9.owl` | The ontology, without example individuals |
 | `obib-examples.owl` | Example individuals for the competency questions. Imports the ontology |
-| `CompetencyQuestions_Review_CE.md` | The 24 competency questions in their reviewed wording |
-| `OBIB_competency_questions_verification_2.9_reviewed.docx` | Report with each of the 28 questions, its query and its verification |
+| `OBIB_competency_questions.txt` | The 24 competency questions in their reviewed wording |
+| `OBIB_competency_questions_verification_2.9.docx` | Report with each of the 28 questions, its query and its verification |
 
 ## Repository
 This repository exists to provide clear traceability and tracked changes for the ontology's development. Commits should include descriptive messages, and this changelog will be updated to reflect the differences between versions as work progresses.
